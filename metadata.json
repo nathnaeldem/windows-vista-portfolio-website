@@ -1,0 +1,7 @@
+{
+  "name": "Nathnael Demeke - Vista OS Portfolio",
+  "description": "A personal portfolio website modeled after the Windows Vista operating system interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
